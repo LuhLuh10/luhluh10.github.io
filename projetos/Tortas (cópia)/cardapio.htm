@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cardápio Completo - Les Tartes de Tante Claudia</title>
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+    <div class="top-bar">
+        <nav class="nav-left">
+            <a href="index.html#sobre-nos">SOBRE NÓS</a>
+            <a href="cardapio_completo.html">CARDÁPIO</a> </nav>
+        <header class="main-header-title">
+            LES TARTES <br />DE TANTE CLAUDIA
+        </header>
+        <nav class="nav-right">
+            <a href="index.html#inicio">INÍCIO</a>
+            <a href="index.html#contato">CONTATO</a>
+            <div class="nav-icons">
+                <button id="user-login-btn" class="icon-button">
+                    <img src="Imagens/person_110935.png" alt="User Icon">
+                </button>
+                <button id="notification-bell-btn" class="icon-button">
+                    <img src="Imagens/notification_bell_alarm_icon_149423.png" alt="Bell Icon">
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <div id="notification-sidebar" class="notification-sidebar">
+        <button class="close-btn">&times;</button>
+        <h3>Notificações</h3>
+        <ul>
+            <li>Seu pedido #1234 foi enviado!</li>
+            <li>Nova promoção: 50% OFF em tartes selecionadas!</li>
+            <li>Lembrete: evento de degustação na terça-feira.</li>
+        </ul>
+        <p class="no-notifications" style="display: none;">Nenhuma nova notificação.</p>
+    </div>
+
+    <div id="login-sidebar" class="login-sidebar">
+        <button class="close-btn">&times;</button>
+        <h3>Login / Cadastro</h3>
+        <form class="login-form">
+            <div class="form-group">
+                <label for="username">Usuário:</label>
+                <input type="text" id="username" name="username" placeholder="Seu nome de usuário ou e-mail" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Senha:</label>
+                <input type="password" id="password" name="password" placeholder="Sua senha" required>
+            </div>
+            <button type="submit" class="submit-btn">Entrar</button>
+            <p class="form-text">Ainda não tem conta? <a href="#">Cadastre-se aqui</a></p>
+            <p class="form-text"><a href="#">Esqueceu a senha?</a></p>
+        </form>
+    </div>
+
+    <main>
+        <section class="section menu-full-section" id="cardapio-completo">
+            <div class="menu-header">
+                <h2>TODAS AS NOSSAS TARTES</h2>
+                <p>Descubra a arte em cada mordida. Sabores que encantam e inspiram.</p>
+            </div>
+
+            <div class="menu-category">
+                <h3>Tartes Clássicas</h3>
+                <div class="tartes-grid">
+                    <div class="tarte-card">
+                        <img src="Imagens/torta1.jpg" alt="Tradição Dourada" />
+                        <h3>Tradição Dourada</h3>
+                        <p>"O sabor do aconchego, direito do forno para sua memória."</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$55,00</span>
+                        </div>
+                    </div>
+                    <div class="tarte-card">
+                        <img src="Imagens/limao1.jpg" alt="Explosão Cítrica" />
+                        <h3>Explosão Cítrica</h3>
+                        <p>"Uma mordida e o frescor te invade como um raio de sol."</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$85,00</span>
+                        </div>
+                    </div>
+                    <div class="tarte-card">
+                        <img src="Imagens/pozinho_torta1.jpg" alt="Nuvem de Cacau" />
+                        <h3>Nuvem de Cacau</h3>
+                        <p>"Leve como o céu, intensa como o primeiro amor."</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$65,00</span>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+
+            <div class="menu-category">
+                <h3>Tartes Especiais</h3>
+                <div class="tartes-grid">
+                    <div class="tarte-card">
+                        <img src="Imagens/roxo1.jpg" alt="Mistério Violeta" />
+                        <h3>Mistério Violeta</h3>
+                        <p>"Um sabor tão belo quanto raro - ouse provar o inesperado."</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$85,55</span>
+                        </div>
+                    </div>
+                    <div class="tarte-card">
+                        <img src="Imagens/humm1.jpg" alt="Pecado Vermelho" />
+                        <h3>Pecado Vermelho</h3>
+                        <p>"Doce, provocante e impossível de resistir."</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$65,00</span>
+                        </div>
+                    </div>
+                    <div class="tarte-card">
+                        <img src="Imagens/oreo1.jpg" alt="Tormenta Cookies N Cream" />
+                        <h3>Tormenta Cookies N Cream</h3>
+                        <p>"Camadas de creme, crocância e desejo. A tempestade começa na primeira mordida."</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$65,00</span>
+                        </div>
+                    </div>
+                    <div class="tarte-card">
+                        <img src="Imagens/smuch1.jpg" alt="Limão em Chamas" />
+                        <h3>Limão em Chamas</h3>
+                        <p>"O doce do fogo, o corte do limão. Um choque de sabores."</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$65,00</span>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+
+            <section class="section order-button-section">
+                <a href="pedido.html" class="order-button">FAZER SEU PEDIDO PERSONALIZADO</a>
+            </section>
+
+        </section>
+    </main>
+
+    <footer id="contato-footer">
+        © Les Tartes de Tante Claudia 2025
+    </footer>
+
+    <script>
+        // SCRIPT PARA AS ABAS LATERAIS (NOTIFICAÇÃO E LOGIN) - Copie e cole do seu index.html
+        const notificationBellBtn = document.getElementById('notification-bell-btn');
+        const notificationSidebar = document.getElementById('notification-sidebar');
+        const closeNotificationBtn = notificationSidebar.querySelector('.close-btn');
+
+        const userLoginBtn = document.getElementById('user-login-btn');
+        const loginSidebar = document.getElementById('login-sidebar');
+        const closeLoginBtn = loginSidebar.querySelector('.close-btn');
+
+        function closeAllSidebars() {
+            notificationSidebar.classList.remove('open');
+            loginSidebar.classList.remove('open');
+        }
+
+        function toggleNotificationSidebar() {
+            if (notificationSidebar.classList.contains('open')) {
+                notificationSidebar.classList.remove('open');
+            } else {
+                closeAllSidebars(); // Fecha outras abas antes de abrir esta
+                notificationSidebar.classList.add('open');
+            }
+        }
+
+        function toggleLoginSidebar() {
+            if (loginSidebar.classList.contains('open')) {
+                loginSidebar.classList.remove('open');
+            } else {
+                closeAllSidebars(); // Fecha outras abas antes de abrir esta
+                loginSidebar.classList.add('open');
+            }
+        }
+
+        notificationBellBtn.addEventListener('click', toggleNotificationSidebar);
+        closeNotificationBtn.addEventListener('click', toggleNotificationSidebar);
+
+        userLoginBtn.addEventListener('click', toggleLoginSidebar);
+        closeLoginBtn.addEventListener('click', toggleLoginSidebar);
+
+        document.addEventListener('click', (event) => {
+            const target = event.target;
+            const isClickInsideNotificationSidebar = notificationSidebar.contains(target);
+            const isClickInsideLoginSidebar = loginSidebar.contains(target);
+            const isClickOnNotificationBell = notificationBellBtn.contains(target);
+            const isClickOnUserLogin = userLoginBtn.contains(target);
+
+            if (!isClickInsideNotificationSidebar && !isClickOnNotificationBell && notificationSidebar.classList.contains('open')) {
+                notificationSidebar.classList.remove('open');
+            }
+
+            if (!isClickInsideLoginSidebar && !isClickOnUserLogin && loginSidebar.classList.contains('open')) {
+                loginSidebar.classList.remove('open');
+            }
+        });
+
+        loginSidebar.addEventListener('click', (event) => {
+            event.stopPropagation();
+        });
+        notificationSidebar.addEventListener('click', (event) => {
+            event.stopPropagation();
+        });
+    </script>
+</body>
+</html>

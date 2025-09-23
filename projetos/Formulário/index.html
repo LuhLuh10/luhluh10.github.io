@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Pizzaria Luvitt</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <style>
+    body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0; /* Opcional: cor de fundo de fallback */
+    background-image: url("Imagens/pizza1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.9); /* Branco semi-transparente */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    text-align: left;
+    width: 80%;
+    max-width: 600px;
+}
+
+h1 {
+    color: #fff; /* Texto branco para o título */
+    text-align: center;
+    margin-bottom: 30px; /* Substitua 'Chalkboard', cursive por uma fonte que se assemelhe à da imagem */
+    font-family: 'Chalkboard', cursive;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    background-color: #e4572e; /* Cor de fundo para o título, um tom de vermelho/laranja */
+    padding: 10px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #e4572e; /* Cor para os subtítulos */
+    margin-top: 25px;
+    margin-bottom: 15px;
+    border-bottom: 2px dashed #f0c929; /* Borda inferior tracejada */
+    padding-bottom: 10px;
+}
+
+p {
+    color: #333; /* Cor do texto normal */
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+label {
+    display: inline-block;
+    margin-right: 15px;
+    color: #555;
+    font-weight: bold;
+
+    font-family: 'Handwritten', cursive;
+}
+
+input[type="checkbox"] { 
+    margin-right: 5px;
+    transform: scale(1.2); /* Aumenta o tamanho das checkboxes */
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-top: 5px;
+    font-family: 'Arial', sans-serif;
+}
+
+button[type="submit"] {
+    background-color: #e72a09; /* Cor do botão */
+    color: #000000; /* Texto branco no botão */
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+button[type="submit"]:hover {
+    background-color: #e4572e; /* Cor do botão ao passar o mouse */
+}
+
+
+.alerta-limite {
+    animation: shake 0.5s ease-in-out;
+    border: 1px solid #e74c3c;
+    background-color: #fdecea;
+    color: #c0392b;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Estilos para aplicar imagem de fundo a uma seção com a classe "secao-com-fundo" */
+.secao-com-fundo {
+    background-image: url('caminho/para/sua/imagem.jpg');
+/* Outros estilos para a seção... */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    /* Você pode precisar definir uma altura para a div para que o fundo seja visível */
+    min-height: 300px;
+}
+
+/* Estilos para aplicar imagem de fundo a uma seção com o ID "fundo-especial" */
+#fundo-especial {
+    background-image: url('imagens/');
+    /* Outros estilos para a seção... */
+    width: 50%;
+    height: 200px;
+}
+   </style>
+</head>
+<body>
+<div class="container">
+    <h1>🍕 Pizzaria Luvitt</h1>
+
+    <form action="/pedido" method="post">
+        <div class="dados-cliente">
+            <h2>📱 Informações do Cliente</h2>
+            <label for="telefone">Número de celular:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(+55) 11 91234-5678"
+                pattern="^\+\d" required>
+        </div>
+
+        <div class="tipo-pizza">
+            <h2>🔸 Tipo de Pizza</h2>
+            <label><input type="radio" name="tipo_pizza" value="Salgada" required> Somente Salgada</label><br>
+            <label><input type="radio" name="tipo_pizza" value="Doce"> Somente Doce</label><br>
+            <label><input type="radio" name="tipo_pizza" value="Ambas"> Salgada e Doce</label>
+        </div>
+
+        <div class="broto">
+            <h2>🍽️ Você quer pizza Broto?</h2>
+            <label><input type="checkbox" name="broto" value="Sim"> Sim (pequena individual)</label>
+        </div>
+
+        <div class="tamanho">
+            <h2>📏 Tamanho da Pizza:</h2>
+            <p>Escolha uma opção:</p>
+            <label>
+                <input type="radio" name="tamanho_pizza" value="Pequena (20–25 cm, 1–2 pessoas, R$ 25)" required>
+                <strong>Pequena (P)</strong> – 20 a 25 cm | Serve 1 a 2 pessoas | <strong>R$ 25</strong>
+            </label><br>
+            <label>
+                <input type="radio" name="tamanho_pizza" value="Média (30 cm, 2–3 pessoas, R$ 55)">
+                <strong>Média (M)</strong> – 30 cm | Serve 2 a 3 pessoas | <strong>R$ 55</strong>
+            </label><br>
+            <label>
+                <input type="radio" name="tamanho_pizza" value="Grande (35 cm, 3–4 pessoas, R$ 70)">
+                <strong>Grande (G)</strong> – 35 cm | Serve 3 a 4 pessoas | <strong>R$ 70</strong>
+            </label><br>
+            <label>
+                <input type="radio" name="tamanho_pizza" value="Gigante (40 cm ou mais, 5+ pessoas, R$ 85)">
+                <strong>Gigante / Família</strong> – 40 cm ou mais | Serve 5 ou mais pessoas | <strong>R$ 85</strong>
+            </label>
+        </div>
+
+        <div class="sabores">
+            <h2>🍕 Sabores de Pizza Salgada</h2>
+            <ul id="sabores-salgados">
+                <li><input type="checkbox" name="sabor[]" value="Mussarela"> Mussarela – Queijo mussarela e orégano</li>
+                <li><input type="checkbox" name="sabor[]" value="Calabresa"> Calabresa – Linguiça calabresa e cebola</li>
+                <li><input type="checkbox" name="sabor[]" value="Marguerita"> Marguerita – Mussarela, tomate e manjericão</li>
+                <li><input type="checkbox" name="sabor[]" value="Portuguesa"> Portuguesa – Presunto, ovo, cebola, azeitona, ervilha, mussarela</li>
+                <li><input type="checkbox" name="sabor[]" value="Frango com Catupiry"> Frango com Catupiry – Frango e requeijão tipo Catupiry</li>
+                <li><input type="checkbox" name="sabor[]" value="Carne seca com catupiry"> Carne seca com catupiry – Carne seca, requeijão, cebola </li>
+                <li><input type="checkbox" name="sabor[]" value="Bacon com cheddar"> Bacon com cheddar – Bacon, cheddar, mussarela </li>
+                <li><input type="checkbox" name="sabor[]" value="Camarão"> Camarão – Camarão, mussarela, alho, salsa </li>
+                <li><input type="checkbox" name="sabor[]" value="Pepperoni"> Pepperoni – Linguiça pepperoni e mussarela </li>
+            </ul>
+        </div>
+
+        <div class="sabores-doces">
+            <h2>🍫 Sabores de Pizza Doce</h2>
+            <ul id="sabores-doces">
+                <li><input type="checkbox" name="sabor[]" value="Chocolate"> Chocolate – Chocolate ao leite derretido e mussarela</li>
+                <li><input type="checkbox" name="sabor[]" value="Prestígio"> Prestígio – Chocolate, coco ralado, leite condensado</li>
+                <li><input type="checkbox" name="sabor[]" value="Romeu e Julieta"> Romeu e Julieta – Queijo e goiabada</li>
+                <li><input type="checkbox" name="sabor[]" value="Nutella"> Nutella – Nutella pura</li>
+                <li><input type="checkbox" name="sabor[]" value="Nutella com morango"> Nutella com morango – Nutella e morangos frescos</li>
+                <li><input type="checkbox" name="sabor[]" value="Kit Kat"> Kit Kat – Kit Kat picado, chocolate e leite condensado</li>
+            </ul>
+        </div>
+
+        <div class="bebidas">
+            <h2>🥤 Deseja alguma bebida?</h2>
+            <label><input type="radio" name="bebida" value="Nenhuma" onclick="mostrarBebidas(false)" required> Nenhuma</label><br>
+            <label><input type="radio" name="bebida" value="Refrigerante" onclick="mostrarBebidas(true)"> Refrigerante</label><br>
+            <label><input type="radio" name="bebida" value="Outra" onclick="mostrarBebidas(true)"> Outra bebida</label>
+
+            <div id="opcoes-bebidas" style="display:none; margin-top:10px;">
+                <label for="bebida_escolhida">Selecione a bebida:</label>
+                <select name="bebida_escolhida" id="bebida_escolhida">
+                    <optgroup label="Refrigerantes">
+                        <option>Coca-Cola - Lata R$ 5,00</option>
+                        <option>Guaraná Antarctica - 2L R$ 9,00</option>
+                        <option>Fanta Laranja - 600ml R$ 6,50</option>
+                        <option>Pepsi Black - Lata R$ 4,00</option>
+                        <option>Dolly - 2L R$ 7,00</option>
+                        <option>Sprite - Lata R$ 5,00</option>
+                    </optgroup>
+                    <optgroup label="Outras Bebidas">
+                        <option>Água Mineral 500ml R$ 2,50 </option>
+                        <option>Suco de caixinha R$ 4,00 </option>
+                        <option>Suco natural 500ml R$ 6,00 </option>
+                        <option>Chá gelado 500ml R$ 5,00</option>
+                    </optgroup>
+                </select>
+            </div>
+        </div>
+
+        <div class="entrega">
+            <h2>🚚 Como você quer receber sua pizza?</h2>
+            <label><input type="radio" name="entrega" value="delivery" onclick="mostrarEntrega('delivery')" required> Quero Delivery</label><br>
+            <label><input type="radio" name="entrega" value="retirada" onclick="mostrarEntrega('retirada')"> Quero Retirar no Local</label>
+
+            <div id="delivery-info" style="display:none; margin-top: 15px;">
+                <h3>📍 Endereço para entrega</h3>
+                <label>Rua:</label>
+                <input type="text" name="rua" required><br>
+                <label>Número:</label>
+                <input type="text" name="numero" required><br>
+                <label>Bairro:</label>
+                <input type="text" name="bairro" required><br>
+                <label>Cidade:</label>
+                <input type="text" name="cidade" required><br>
+                <label>Complemento (opcional):</label>
+                <input type="text" name="complemento"><br><br>
+                <strong>🔐 Seu código de confirmação é: <span id="codigo-confirmacao"></span></strong>
+            </div>
+
+            <div id="retirada-info" style="display:none; margin-top: 15px;">
+                <h3>🏠 Endereço da Pizzaria</h3>
+                <p>📌 Av. Sabores da Noite, 1234 – Bairro Pizzaville, Cidade Delícia</p>
+            </div>
+        </div>
+
+
+        <script>
+            function mostrarBebidas(mostrar) {
+                document.getElementById('opcoes-bebidas').style.display = mostrar ? "block" : "none";
+            }
+
+            const tipoPizzaRadios = document.getElementsByName('tipo_pizza');
+            const salgados = document.querySelectorAll('#sabores-salgados input[type="checkbox"]');
+            const doces = document.querySelectorAll('#sabores-doces input[type="checkbox"]');
+
+            function getTipoSelecionado() {
+                for (const radio of tipoPizzaRadios) {
+                    if (radio.checked) return radio.value;
+                }
+                return null;
+            }
+
+            function limitarCheckboxes(grupo, limite) {
+                let selecionados = 0;
+                grupo.forEach(cb => {
+                    cb.disabled = false;
+                    if (cb.checked) selecionados++;
+                });
+
+                if (selecionados >= limite) {
+                    grupo.forEach(cb => {
+                        if (!cb.checked) cb.disabled = true;
+                    });
+                } else {
+                    grupo.forEach(cb => cb.disabled = false);
+                }
+            }
+
+            function atualizarLimites() {
+                const tipo = getTipoSelecionado();
+
+                if (tipo === "Salgada") {
+                    limitarCheckboxes(salgados, 4);
+                    doces.forEach(cb => {
+                        cb.checked = false;
+                        cb.disabled = true;
+                    });
+                } else if (tipo === "Doce") {
+                    limitarCheckboxes(doces, 4);
+                    salgados.forEach(cb => {
+                        cb.checked = false;
+                        cb.disabled = true;
+                    });
+                } else if (tipo === "Ambas") {
+                    limitarCheckboxes(salgados, 4);
+                    limitarCheckboxes(doces, 4);
+                }
+            }
+
+            tipoPizzaRadios.forEach(r => r.addEventListener('change', atualizarLimites));
+            salgados.forEach(cb => cb.addEventListener('change', atualizarLimites));
+            doces.forEach(cb => cb.addEventListener('change', atualizarLimites));
+
+                        function gerarCodigoConfirmacao() {
+                return Math.floor(Math.random() * (99999 - 1000 + 1)) + 1000;
+            }
+
+            function mostrarEntrega(tipo) {
+                const delivery = document.getElementById('delivery-info');
+                const retirada = document.getElementById('retirada-info');
+                const codigo = document.getElementById('codigo-confirmacao');
+
+                if (tipo === 'delivery') {
+                    delivery.style.display = 'block';
+                    retirada.style.display = 'none';
+                    codigo.textContent = gerarCodigoConfirmacao();
+                } else {
+                    delivery.style.display = 'none';
+                    retirada.style.display = 'block';
+                }
+            }
+
+        </script>
+
+        <button type="submit" style="display: block; margin: 20px auto;">✅ Fazer Pedido</button>
+    </form>
+</div>
+</body>
+</html

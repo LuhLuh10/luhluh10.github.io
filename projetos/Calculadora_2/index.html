@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <!-- Botões de tema -->
+  <div class="temas">
+    <button onclick="mudarCor('preto')"></button>
+    <button onclick="mudarCor('branco')"></button>
+    <button onclick="mudarCor('gradiente')"></button>
+  </div>
+
+  <div class="calculadora">
+    <!-- Título + expansão -->
+    <div class="titulo-container" style="display:flex;justify-content:space-between;align-items:center;">
+      <h1>Calculadora</h1>
+      <button id="expandir-btn" onclick="toggleCientificos()">⇵</button>
+    </div>
+
+    <!-- Tela de resultado -->
+    <p id="resultado"></p>
+
+    <!-- Botões principais -->
+    <table>
+      <tr>
+        <td><button class="button" onclick="clean()">C</button></td>
+        <td><button class="button" onclick="back()">⌫</button></td>
+        <td><button class="button" onclick="insert('/')">÷</button></td>
+        <td><button class="button" onclick="insert('*')">X</button></td>
+      </tr>
+      <tr>
+        <td><button class="button" onclick="insert('7')">7</button></td>
+        <td><button class="button" onclick="insert('8')">8</button></td>
+        <td><button class="button" onclick="insert('9')">9</button></td>
+        <td><button class="button" onclick="insert('-')">-</button></td>
+      </tr>
+      <tr>
+        <td><button class="button" onclick="insert('4')">4</button></td>
+        <td><button class="button" onclick="insert('5')">5</button></td>
+        <td><button class="button" onclick="insert('6')">6</button></td>
+        <td><button class="button" onclick="insert('+')">+</button></td>
+      </tr>
+      <tr>
+        <td><button class="button" onclick="insert('1')">1</button></td>
+        <td><button class="button" onclick="insert('2')">2</button></td>
+        <td><button class="button" onclick="insert('3')">3</button></td>
+        <td rowspan="2"><button class="button" id="igual" onclick="calcular()">=</button></td>
+      </tr>
+      <tr>
+        <td colspan="2"><button class="button" id="zero" onclick="insert('0')">0</button></td>
+        <td><button class="button" onclick="insert('.')">.</button></td>
+      </tr>
+    </table>
+
+    <!-- Botões científicos unificados -->
+    <div id="cientificos" style="display: none; margin-top: 10px;">
+      <button onclick="insert('sin(')">sin</button>
+      <button onclick="insert('cos(')">cos</button>
+      <button onclick="insert('tan(')">tan</button>
+      <button onclick="insert('√(')">√</button>
+      <button onclick="insert('log(')">log</button>
+      <button onclick="insert('%')">%</button>
+      <button onclick="insert('^')">^</button>
+      <button id="moeda-btn" onclick="toggleMoeda()">💱</button>
+      <button onclick="insert('(')">(</button>
+      <button onclick="insert(')')">)</button>
+      <button onclick="Mmais()">M+</button>
+      <button onclick="MR()">MR</button>
+      <button onclick="MC()">MC</button>
+    </div>
+
+    <!-- Painel de conversão -->
+    <div id="moeda-panel" style="display:none;margin-top:5px;">
+      <h3>Conversão de Moeda</h3>
+      <select id="moeda-de">
+        <option value="BRL">BRL</option>
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+      </select>
+      <select id="moeda-para">
+        <option value="BRL">BRL</option>
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+      </select>
+      <input type="number" id="valor-moeda" placeholder="Valor">
+      <button onclick="converterMoeda()">⇄</button>
+      <p id="resultado-moeda"></p>
+    </div>
+
+    <!-- Histórico -->
+    <div id="historico" style="margin-top:10px; max-height:100px; overflow-y:auto; background:#eee; padding:5px; border-radius:5px;"></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Encomendar - Les Tartes de Tante Claudia</title>
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+    <div class="top-bar">
+        <nav class="nav-left">
+            <a href="index.html#sobre-nos">SOBRE NÓS</a>
+            <a href="cardapio_completo.html">CARDÁPIO</a>
+        </nav>
+        <header class="main-header-title">
+            LES TARTES <br />DE TANTE CLAUDIA
+        </header>
+        <nav class="nav-right">
+            <a href="index.html#inicio">INÍCIO</a>
+            <a href="index.html#contato">CONTATO</a>
+            <div class="nav-icons">
+                <button id="user-login-btn" class="icon-button">
+                    <img src="Imagens/person_110935.png" alt="User Icon">
+                </button>
+                <button id="notification-bell-btn" class="icon-button">
+                    <img src="Imagens/notification_bell_alarm_icon_149423.png" alt="Bell Icon">
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <div id="notification-sidebar" class="notification-sidebar">
+        <button class="close-btn">&times;</button>
+        <h3>Notificações</h3>
+        <ul>
+            <li>Seu pedido #1234 foi enviado!</li>
+            <li>Nova promoção: 50% OFF em tartes selecionadas!</li>
+            <li>Lembrete: evento de degustação na terça-feira.</li>
+        </ul>
+        <p class="no-notifications" style="display: none;">Nenhuma nova notificação.</p>
+    </div>
+
+    <div id="login-sidebar" class="login-sidebar">
+        <button class="close-btn">&times;</button>
+        <h3>Login / Cadastro</h3>
+        <form class="login-form">
+            <div class="form-group">
+                <label for="username">Usuário:</label>
+                <input type="text" id="username" name="username" placeholder="Seu nome de usuário ou e-mail" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Senha:</label>
+                <input type="password" id="password" name="password" placeholder="Sua senha" required>
+            </div>
+            <button type="submit" class="submit-btn">Entrar</button>
+            <p class="form-text">Ainda não tem conta? <a href="#">Cadastre-se aqui</a></p>
+            <p class="form-text"><a href="#">Esqueceu a senha?</a></p>
+        </form>
+    </div>
+
+    <main>
+        <section class="section order-page-header">
+            <h2>MONTE SEU PEDIDO</h2>
+            <p>Escolha seus sabores favoritos e o tamanho ideal para sua celebração!</p>
+        </section>
+
+        <section class="section order-form-section">
+            <form id="orderForm" class="order-form">
+                <div class="order-item-selection">
+                    <h3>1. Escolha suas Tartes</h3>
+                    <div class="tartes-selection-grid">
+                        <div class="selectable-tarte-card" data-name="Tradição Dourada" data-price="55.00" data-image="Imagens/torta1.jpg">
+                            <img src="Imagens/torta1.jpg" alt="Tradição Dourada">
+                            <h4>Tradição Dourada</h4>
+                            <p>R$55,00</p>
+                            <input type="number" min="0" value="0" class="item-quantity" data-price="55.00">
+                            <label>Qtd:</label>
+                        </div>
+
+                        <div class="selectable-tarte-card" data-name="Nuvem de Cacau" data-price="65.00" data-image="Imagens/pozinho_torta1.jpg">
+                            <img src="Imagens/pozinho_torta1.jpg" alt="Nuvem de Cacau">
+                            <h4>Nuvem de Cacau</h4>
+                            <p>R$65,00</p>
+                            <input type="number" min="0" value="0" class="item-quantity" data-price="65.00">
+                            <label>Qtd:</label>
+                        </div>
+
+                        <div class="selectable-tarte-card" data-name="Pecado Vermelho" data-price="65.00" data-image="Imagens/humm1.jpg">
+                            <img src="Imagens/humm1.jpg" alt="Pecado Vermelho">
+                            <h4>Pecado Vermelho</h4>
+                            <p>R$65,00</p>
+                            <input type="number" min="0" value="0" class="item-quantity" data-price="65.00">
+                            <label>Qtd:</label>
+                        </div>
+
+                         <div class="selectable-tarte-card" data-name="Mistério Violeta" data-price="85.55" data-image="Imagens/roxo1.jpg">
+                            <img src="Imagens/roxo1.jpg" alt="Mistério Violeta">
+                            <h4>Mistério Violeta</h4>
+                            <p>R$85,55</p>
+                            <input type="number" min="0" value="0" class="item-quantity" data-price="85.55">
+                            <label>Qtd:</label>
+                        </div>
+
+                        <div class="selectable-tarte-card" data-name="Explosão Cítrica" data-price="85.00" data-image="Imagens/limao1.jpg">
+                            <img src="Imagens/limao1.jpg" alt="Explosão Cítrica">
+                            <h4>Explosão Cítrica</h4>
+                            <p>R$85,00</p>
+                            <input type="number" min="0" value="0" class="item-quantity" data-price="85.00">
+                            <label>Qtd:</label>
+                        </div>
+
+                        <div class="selectable-tarte-card" data-name="Tormenta Cookies N Cream" data-price="65.00" data-image="Imagens/oreo1.jpg">
+                            <img src="Imagens/oreo1.jpg" alt="Tormenta Cookies N Cream">
+                            <h4>Tormenta Cookies N Cream</h4>
+                            <p>R$65,00</p>
+                            <input type="number" min="0" value="0" class="item-quantity" data-price="65.00">
+                            <label>Qtd:</label>
+                        </div>
+
+                        <div class="selectable-tarte-card" data-name="Limão em Chamas" data-price="65.00" data-image="Imagens/smuch1.jpg">
+                            <img src="Imagens/smuch1.jpg" alt="Limão em Chamas">
+                            <h4>Limão em Chamas</h4>
+                            <p>R$65,00</p>
+                            <input type="number" min="0" value="0" class="item-quantity" data-price="65.00">
+                            <label>Qtd:</label>
+                        </div>
+
+                        </div>
+                </div>
+
+                <div class="order-details-section">
+                    <h3>2. Detalhes do Pedido</h3>
+
+                    <div class="form-group">
+                        <label for="delivery-date">Data de Retirada/Entrega (Encomenda):</label>
+                        <input type="date" id="delivery-date" name="delivery-date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="delivery-time">Horário de Retirada/Entrega:</label>
+                        <input type="time" id="delivery-time" name="delivery-time" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comments">Observações (Alergias, Decoração, Mensagem):</label>
+                        <textarea id="comments" name="comments" rows="5" placeholder="Ex: Sem glúten, Feliz Aniversário, etc."></textarea>
+                    </div>
+                </div>
+
+                <div class="order-summary">
+                    <h3>Resumo do Pedido</h3>
+                    <ul id="order-list">
+                        <li>Nenhum item selecionado ainda.</li>
+                    </ul>
+                    <p class="total-price">Total: <span id="total-price">R$0,00</span></p>
+                    <button type="submit" class="submit-order-button">FINALIZAR PEDIDO</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contato-footer">
+        © Les Tartes de Tante Claudia 2025
+    </footer>
+
+    <script>
+        // SCRIPT PARA AS ABAS LATERAIS (NOTIFICAÇÃO E LOGIN) - Copie e cole do seu index.html
+        const notificationBellBtn = document.getElementById('notification-bell-btn');
+        const notificationSidebar = document.getElementById('notification-sidebar');
+        const closeNotificationBtn = notificationSidebar.querySelector('.close-btn');
+
+        const userLoginBtn = document.getElementById('user-login-btn');
+        const loginSidebar = document.getElementById('login-sidebar');
+        const closeLoginBtn = loginSidebar.querySelector('.close-btn');
+
+        function closeAllSidebars() {
+            notificationSidebar.classList.remove('open');
+            loginSidebar.classList.remove('open');
+        }
+
+        function toggleNotificationSidebar() {
+            if (notificationSidebar.classList.contains('open')) {
+                notificationSidebar.classList.remove('open');
+            } else {
+                closeAllSidebars();
+                notificationSidebar.classList.add('open');
+            }
+        }
+
+        function toggleLoginSidebar() {
+            if (loginSidebar.classList.contains('open')) {
+                loginSidebar.classList.remove('open');
+            } else {
+                closeAllSidebars();
+                loginSidebar.classList.add('open');
+            }
+        }
+
+        notificationBellBtn.addEventListener('click', toggleNotificationSidebar);
+        closeNotificationBtn.addEventListener('click', toggleNotificationSidebar);
+
+        userLoginBtn.addEventListener('click', toggleLoginSidebar);
+        closeLoginBtn.addEventListener('click', toggleLoginSidebar);
+
+        document.addEventListener('click', (event) => {
+            const target = event.target;
+            const isClickInsideNotificationSidebar = notificationSidebar.contains(target);
+            const isClickInsideLoginSidebar = loginSidebar.contains(target);
+            const isClickOnNotificationBell = notificationBellBtn.contains(target);
+            const isClickOnUserLogin = userLoginBtn.contains(target);
+
+            if (!isClickInsideNotificationSidebar && !isClickOnNotificationBell && notificationSidebar.classList.contains('open')) {
+                notificationSidebar.classList.remove('open');
+            }
+
+            if (!isClickInsideLoginSidebar && !isClickOnUserLogin && loginSidebar.classList.contains('open')) {
+                loginSidebar.classList.remove('open');
+            }
+        });
+
+        loginSidebar.addEventListener('click', (event) => {
+            event.stopPropagation();
+        });
+        notificationSidebar.addEventListener('click', (event) => {
+            event.stopPropagation();
+        });
+
+
+        // SCRIPT PARA O CÁLCULO DO PEDIDO
+        document.addEventListener('DOMContentLoaded', () => {
+            const quantityInputs = document.querySelectorAll('.item-quantity');
+            const orderList = document.getElementById('order-list');
+            const totalPriceSpan = document.getElementById('total-price');
+
+            function updateOrderSummary() {
+                let total = 0;
+                orderList.innerHTML = ''; // Limpa a lista atual
+
+                let hasItems = false;
+
+                quantityInputs.forEach(input => {
+                    const quantity = parseInt(input.value);
+                    const itemPrice = parseFloat(input.dataset.price);
+                    const card = input.closest('.selectable-tarte-card');
+                    const itemName = card.dataset.name;
+
+                    if (quantity > 0) {
+                        hasItems = true;
+                        const itemTotal = quantity * itemPrice;
+                        total += itemTotal;
+
+                        const listItem = document.createElement('li');
+                        listItem.textContent = `${quantity}x ${itemName} - R$${itemTotal.toFixed(2)}`;
+                        orderList.appendChild(listItem);
+                    }
+                });
+
+                if (!hasItems) {
+                    const noItemsMessage = document.createElement('li');
+                    noItemsMessage.textContent = 'Nenhum item selecionado ainda.';
+                    orderList.appendChild(noItemsMessage);
+                }
+
+                totalPriceSpan.textContent = `R$${total.toFixed(2)}`;
+            }
+
+            quantityInputs.forEach(input => {
+                input.addEventListener('change', updateOrderSummary);
+                input.addEventListener('input', updateOrderSummary); // Para atualizar em tempo real
+            });
+
+            // Inicializa o resumo do pedido ao carregar a página
+            updateOrderSummary();
+
+            // Opcional: Adicionar lógica para enviar o pedido
+            const orderForm = document.getElementById('orderForm');
+            orderForm.addEventListener('submit', function(event) {
+                event.preventDefault(); // Impede o envio padrão do formulário
+
+                const selectedItems = [];
+                quantityInputs.forEach(input => {
+                    const quantity = parseInt(input.value);
+                    if (quantity > 0) {
+                        const card = input.closest('.selectable-tarte-card');
+                        selectedItems.push({
+                            name: card.dataset.name,
+                            quantity: quantity,
+                            price: parseFloat(input.dataset.price)
+                        });
+                    }
+                });
+
+                const deliveryDate = document.getElementById('delivery-date').value;
+                const deliveryTime = document.getElementById('delivery-time').value;
+                const comments = document.getElementById('comments').value;
+                const total = parseFloat(totalPriceSpan.textContent.replace('R$', '').replace(',', '.'));
+
+                if (selectedItems.length === 0) {
+                    alert('Por favor, selecione pelo menos uma tarte para fazer o pedido.');
+                    return;
+                }
+                if (!deliveryDate || !deliveryTime) {
+                    alert('Por favor, preencha a data e o horário de retirada/entrega.');
+                    return;
+                }
+
+
+                let orderDetails = "Seu pedido:\n\n";
+                selectedItems.forEach(item => {
+                    orderDetails += `${item.quantity}x ${item.name} (R$${(item.quantity * item.price).toFixed(2)})\n`;
+                });
+                orderDetails += `\nData/Hora: ${deliveryDate} às ${deliveryTime}`;
+                if (comments) {
+                    orderDetails += `\nObservações: ${comments}`;
+                }
+                orderDetails += `\n\nTotal: R$${total.toFixed(2)}`;
+
+                alert(orderDetails + "\n\n(Este é um exemplo. Em um site real, o pedido seria enviado para a confeitaria!)");
+
+               
+            });
+        });
+    </script>
+</body>
+</html>

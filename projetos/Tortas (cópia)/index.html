@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les Tartes de Tante Claudia</title>
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="top-bar">
+    <nav class="nav-left">
+      <a href="#sobre-nos">SOBRE NÓS</a>
+      <a href="cardapio.htm">CARDÁPIO</a>
+    </nav>
+    <header class="main-header-title">
+      LES TARTES <br />DE TANTE CLAUDIA
+    </header>
+    <nav class="nav-right">
+      <a href="#inicio">INÍCIO</a>
+      <a href="#contato">CONTATO</a>
+      <div class="nav-icons">
+          <button id="user-login-btn" class="icon-button">
+              <img src="Imagens/person_110935.png" alt="User Icon">
+          </button>
+          <button id="notification-bell-btn" class="icon-button">
+              <img src="Imagens/notification_bell_alarm_icon_149423.png" alt="Bell Icon">
+          </button>
+      </div>
+    </nav>
+  </div>
+
+  <div id="notification-sidebar" class="notification-sidebar">
+      <button class="close-btn">&times;</button>
+      <h3>Notificações</h3>
+      <ul>
+          <li>Seu pedido #1234 foi enviado!</li>
+          <li>Nova promoção: 50% OFF em tartes selecionadas!</li>
+          <li>Lembrete: evento de degustação na terça-feira.</li>
+      </ul>
+      <p class="no-notifications" style="display: none;">Nenhuma nova notificação.</p>
+  </div>
+
+  <div id="login-sidebar" class="login-sidebar">
+      <button class="close-btn">&times;</button>
+      <h3>Login / Cadastro</h3>
+      <form class="login-form">
+          <div class="form-group">
+              <label for="username">Usuário:</label>
+              <input type="text" id="username" name="username" placeholder="Seu nome de usuário ou e-mail" required>
+          </div>
+          <div class="form-group">
+              <label for="password">Senha:</label>
+              <input type="password" id="password" name="password" placeholder="Sua senha" required>
+          </div>
+          <button type="submit" class="submit-btn">Entrar</button>
+          <p class="form-text">Ainda não tem conta? <a href="#">Cadastre-se aqui</a></p>
+          <p class="form-text"><a href="#">Esqueceu a senha?</a></p>
+      </form>
+  </div>
+
+  <section class="hero-new">
+    <div class="carousel-container-new">
+      <div class="carousel-slide-new">
+        <div class="slide-item slide-dark-background">
+            <img src="Imagens/estelar1.jpg" alt="Fundo com brilhos dourados">
+            <div class="slide-content">
+                <h2>LUXO CELESTIAL: JOIAS DOURADAS PARA O SEU PALADAR</h2>
+            </div>
+        </div>
+
+        <div class="slide-item slide-light-background">
+            <div class="image-half">
+                <img src="Imagens/lugar1.jpg" alt="Torta Café e Chocolate">
+            </div>
+            <div class="text-half">
+                <h2>VENHA SABOREAR AS TARTES MAIS ENCANTADORAS DA CIDADE.</h2>
+                <p><span class="highlight-text-gold">UMA NOITE DE PURA</span> <span class="highlight-text-gold">DEGUSTAÇÃO</span> E <span class="highlight-text-gold">ACONCHEGO!</span></p>
+            </div>
+        </div>
+
+        <div class="slide-item slide-light-background">
+            <div class="image-half">
+                <img src="Imagens/amoras1.jpg" alt="Torta Frutas Vermelhas">
+            </div>
+            <div class="text-half">
+                <h2>DELICADAS POR FORA, <span class="highlight-text-gold">IRRESISTÍVEIS</span> POR DENTRO. NOSSAS TORTAS NÃO ESPERAM... ELAS <span class="highlight-text-gold">SEDUZEM</span>.</h2>
+            </div>
+        </div>
+      </div>
+
+      <button class="carousel-btn prev" onclick="moveSlideNew(-1)">&#10094;</button>
+      <button class="carousel-btn next" onclick="moveSlideNew(1)">&#10095;</button>
+    </div>
+
+    <div class="carousel-controls-new">
+      <button id="pausePlayBtnNew" class="pause-btn">❚❚</button>
+      <div class="carousel-dots-new"></div>
+    </div>
+  </section>
+
+  <section class="section" id="cardapio-selecao">
+    <h2>A SELEÇÃO DO MOMENTO</h2>
+    <div class="tartes-grid">
+      <div class="tarte-card">
+        <img src="Imagens/roxo1.jpg" alt="Mistério Violeta" />
+        <h3>Mistério Violeta</h3>
+        <p>"Um sabor tão belo quanto raro - ouse provar o inesperado."</p>
+        <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+        </div>
+        <div class="price-box">
+            <span class="price">R$85,55</span>
+        </div>
+      </div>
+      <div class="tarte-card">
+        <img src="Imagens/pozinho_torta1.jpg" alt="Nuvem de Cacau" />
+        <h3>Nuvem de Cacau</h3>
+        <p>"Leve como o céu, intensa como o primeiro amor."</p>
+        <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <div class="price-box">
+            <span class="price">R$65,00</span>
+        </div>
+      </div>
+      <div class="tarte-card">
+        <img src="Imagens/torta1.jpg" alt="Tradição Dourada" />
+        <h3>Tradição Dourada</h3>
+        <p>"O sabor do aconchego, direito do forno para sua memória."</p>
+        <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+        </div>
+        <div class="price-box">
+            <span class="price">R$55,00</span>
+        </div>
+      </div>
+      <div class="tarte-card">
+        <img src="Imagens/humm1.jpg" alt="Pecado Vermelho" />
+        <h3>Pecado Vermelho</h3>
+        <p>"Doce, provocante e impossível de resistir."</p>
+        <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <div class="price-box">
+            <span class="price">R$65,00</span>
+        </div>
+      </div>
+      <div class="tarte-card">
+        <img src="Imagens/limao1.jpg" alt="Explosão Cítrica" />
+        <h3>Explosão Cítrica</h3>
+        <p>"Uma mordida e o frescor te invade como um raio de sol."</p>
+        <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+        </div>
+        <div class="price-box">
+            <span class="price">R$85,00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section promo-section">
+    <h2>PROMO DA SEMANA</h2>
+    <p class="promo-off">50% OFF</p>
+    <div class="tartes-grid">
+      <div class="tarte-card">
+        <img src="Imagens/oreo1.jpg" alt="Tormenta Cookies N Cream" />
+        <h3>Tormenta Cookies N Cream</h3>
+        <p>"Camadas de creme, crocância e desejo. A tempestade começa na primeira mordida."</p>
+        <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <div class="price-box">
+            <span class="price">R$65,00</span>
+        </div>
+      </div>
+      <div class="tarte-card">
+        <img src="Imagens/smuch1.jpg" alt="Limão em Chamas" />
+        <h3>Limão em Chamas</h3>
+        <p>"O doce do fogo, o corte do limão. Um choque de sabores."</p>
+        <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+        </div>
+        <div class="price-box">
+            <span class="price">R$65,00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section location-section" id="contato">
+    <h2>NOSSA LOCALIZAÇÃO</h2>
+    <div class="location-content">
+        <div class="map-container">
+            <img src="Imagens/map1.jpg.png" alt="Mapa de localização" />
+        </div>
+        <div class="address-box">
+            <p>Você pode nos encontrar em:</p>
+            <p>Rua Costa Freitas- SP- Pernambuco</p>
+            <p>Ou em:</p>
+            <p>Rua Costa Freitas- SP- Pernambuco</p>
+        </div>
+    </div>
+    <h2 class="social-title">NOS ENCONTRE NAS REDES SOCIAIS:</h2>
+    <div class="social-icons">
+        <a href="#"><img src="Imagens/facebook_logo_icon_147291.png" alt="Facebook"></a>
+        <a href="#"><img src="Imagens/iconfinder-social-media-applications-3instagram-4102579_113804.png" alt="Instagram"></a>
+        <a href="#"><img src="Imagens/tiktok_logo_icon_186896.png" alt="TikTok"></a>
+    </div> 
+  </section>
+
+  <footer id="contato-footer">
+    © Les Tartes de Tante Claudia 2025
+  </footer>
+
+  <script>
+    // Script do carrossel
+    let slideIndexNew = 0;
+    let autoPlayNew = true;
+    let intervalNew;
+
+    const slidesNew = document.querySelector('.carousel-slide-new');
+    const slideItemsNew = document.querySelectorAll('.carousel-slide-new .slide-item');
+    const totalSlidesNew = slideItemsNew.length;
+    const dotsContainerNew = document.querySelector('.carousel-dots-new');
+    const pauseBtnNew = document.getElementById('pausePlayBtnNew');
+
+    function createDotsNew() {
+      dotsContainerNew.innerHTML = '';
+      for (let i = 0; i < totalSlidesNew; i++) {
+        const dot = document.createElement('span');
+        dot.classList.add('dot');
+
+        const inner = document.createElement('span');
+        inner.classList.add('inner-dot');
+        dot.appendChild(inner);
+
+        dot.addEventListener('click', () => {
+          slideIndexNew = i;
+          showSlidesNew();
+        });
+
+        dotsContainerNew.appendChild(dot);
+      }
+    }
+
+    function updateDotsNew() {
+      const dots = document.querySelectorAll('.carousel-dots-new .dot');
+      dots.forEach((dot, i) => {
+        const innerDot = dot.querySelector('.inner-dot');
+        if (i === slideIndexNew) {
+          innerDot.classList.add('active');
+        } else {
+          innerDot.classList.remove('active');
+        }
+      });
+    }
+
+    function showSlidesNew() {
+      slidesNew.style.transform = `translateX(${-slideIndexNew * 100}%)`;
+      updateDotsNew();
+    }
+
+    function moveSlideNew(n) {
+      slideIndexNew = (slideIndexNew + n + totalSlidesNew) % totalSlidesNew;
+      showSlidesNew();
+    }
+
+    function startAutoPlayNew() {
+      intervalNew = setInterval(() => moveSlideNew(1), 5000);
+    }
+
+    function stopAutoPlayNew() {
+      clearInterval(intervalNew);
+    }
+
+    pauseBtnNew.addEventListener('click', () => {
+      autoPlayNew = !autoPlayNew;
+      pauseBtnNew.textContent = autoPlayNew ? '❚❚' : '▶️';
+      autoPlayNew ? startAutoPlayNew() : stopAutoPlayNew();
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      createDotsNew();
+      showSlidesNew();
+      startAutoPlayNew();
+    });
+
+    // SCRIPT PARA AS ABAS LATERAIS (NOTIFICAÇÃO E LOGIN)
+    const notificationBellBtn = document.getElementById('notification-bell-btn');
+    const notificationSidebar = document.getElementById('notification-sidebar');
+    const closeNotificationBtn = notificationSidebar.querySelector('.close-btn');
+
+    const userLoginBtn = document.getElementById('user-login-btn');
+    const loginSidebar = document.getElementById('login-sidebar');
+    const closeLoginBtn = loginSidebar.querySelector('.close-btn');
+
+    function closeAllSidebars() {
+        notificationSidebar.classList.remove('open');
+        loginSidebar.classList.remove('open');
+    }
+
+    function toggleNotificationSidebar() {
+        if (notificationSidebar.classList.contains('open')) {
+            notificationSidebar.classList.remove('open');
+        } else {
+            closeAllSidebars(); // Fecha outras abas antes de abrir esta
+            notificationSidebar.classList.add('open');
+        }
+    }
+
+    function toggleLoginSidebar() {
+        if (loginSidebar.classList.contains('open')) {
+            loginSidebar.classList.remove('open');
+        } else {
+            closeAllSidebars(); // Fecha outras abas antes de abrir esta
+            loginSidebar.classList.add('open');
+        }
+    }
+
+    notificationBellBtn.addEventListener('click', toggleNotificationSidebar);
+    closeNotificationBtn.addEventListener('click', toggleNotificationSidebar);
+
+    userLoginBtn.addEventListener('click', toggleLoginSidebar);
+    closeLoginBtn.addEventListener('click', toggleLoginSidebar);
+
+    // Fechar a barra lateral se clicar fora dela (e fora dos botões)
+    document.addEventListener('click', (event) => {
+        const target = event.target;
+        const isClickInsideNotificationSidebar = notificationSidebar.contains(target);
+        const isClickInsideLoginSidebar = loginSidebar.contains(target);
+        const isClickOnNotificationBell = notificationBellBtn.contains(target);
+        const isClickOnUserLogin = userLoginBtn.contains(target);
+
+        if (!isClickInsideNotificationSidebar && !isClickOnNotificationBell && notificationSidebar.classList.contains('open')) {
+            notificationSidebar.classList.remove('open');
+        }
+
+        if (!isClickInsideLoginSidebar && !isClickOnUserLogin && loginSidebar.classList.contains('open')) {
+            loginSidebar.classList.remove('open');
+        }
+    });
+
+    // Impede o fechamento da barra ao clicar dentro dos inputs do formulário de login
+    loginSidebar.addEventListener('click', (event) => {
+        event.stopPropagation();
+    });
+    notificationSidebar.addEventListener('click', (event) => {
+        event.stopPropagation();
+    });
+
+
+  </script>
+</body>
+</html>
